@@ -1,0 +1,9 @@
+PAINEL DE VÍDEOS · GESTÃO DE RISCOS 2025–2026 (GIGR)
+
+1. No GitHub, crie um repositório PÚBLICO com o nome exato:
+   GIGR_GestaoDeRiscos_2025.2026_Painel.videos
+   (a prévia do link usa esse endereço; se escolher outro nome, me avise que eu ajusto)
+2. Add file > Upload files > arraste index.html e preview.jpg > Commit changes.
+3. Settings > Pages > Branch: main / (root) > Save.
+4. Em 1 a 2 minutos, o painel estará em:
+   https://marceloabelheira-cmd.github.io/GIGR_GestaoDeRiscos_2025.2026_Painel.videos/
